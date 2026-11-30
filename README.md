@@ -28,3 +28,9 @@ A galeria mostrará espaços reservados enquanto as imagens ainda não estiverem
 - A programação e os valores podem mudar; horários de check-in/check-out devem ser confirmados com a anfitriã.
 
 **Observação:** os itens do checklist são salvos localmente no navegador, não sincronizados entre os participantes.
+
+## Primeiro pagamento do aluguel
+
+- A primeira transferência deve ser enviada para **Vitorinha** até **10/12/2026**.
+- Chave Pix (telefone): **11937188999**.
+- O site mostra uma contagem regressiva por dia de calendário (horário de Brasília). O valor desta primeira transferência deve ser confirmado com Vitorinha.
