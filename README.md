@@ -35,7 +35,7 @@ A galeria mostrará espaços reservados enquanto as imagens ainda não estiverem
 - Chave Pix (telefone): **11937188999**.
 - O site mostra uma contagem regressiva por dia de calendário (horário de Brasília). O valor desta primeira transferência deve ser confirmado com Vitorinha.
 
-## Mercado — Group 777
+## Mercado: Group 777
 
 - Lista com 25 itens e quantidades para 5 pessoas, organizada por churrascos, café da manhã, bebidas e apoio.
 - Ovos e guardanapos foram retirados; papel-toalha foi mantido uma única vez; sal grosso foi substituído por sal de parrilla.
