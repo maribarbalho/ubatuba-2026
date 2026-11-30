@@ -22,8 +22,8 @@ A galeria mostrará espaços reservados enquanto as imagens ainda não estiverem
 
 ## Informações da viagem
 
-- O aluguel de R$ 1.300 é dividido igualmente entre cinco pessoas (R$ 260 por pessoa), com total previsto de R$ 336,32 por pessoa incluindo o transporte estimado.
-- Gasolina estimada em R$ 300 e pedágios estimados em R$ 81,60 (ida e volta, via Castello Branco, Ayrton Senna/Carvalho Pinto e Tamoios, tarifas de 2026, sem TAG): R$ 60,00 de gasolina + R$ 16,32 de pedágios por pessoa; transporte R$ 76,32 por pessoa. O custo do pedágio pode variar conforme a rota escolhida.
+- O aluguel de R$ 1.300 é dividido igualmente entre cinco pessoas (R$ 260 por pessoa), com total previsto de R$ 340,00 por pessoa incluindo o transporte estimado.
+- Gasolina estimada em R$ 300 e reserva estimada de pedágios de R$ 100 para ida e volta: R$ 60,00 de gasolina + R$ 20,00 de pedágios por pessoa; transporte estimado de R$ 80,00 por pessoa. O valor real pode variar conforme a rota.
 - A trilha de sábado é opcional, com transporte de barco a consultar previamente.
 - A programação e os valores podem mudar; horários de check-in/check-out devem ser confirmados com a anfitriã.
 
