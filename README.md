@@ -34,3 +34,9 @@ A galeria mostrará espaços reservados enquanto as imagens ainda não estiverem
 - A primeira transferência deve ser enviada para **Vitorinha** até **10/12/2026**.
 - Chave Pix (telefone): **11937188999**.
 - O site mostra uma contagem regressiva por dia de calendário (horário de Brasília). O valor desta primeira transferência deve ser confirmado com Vitorinha.
+
+## Mercado — Group 777
+
+- Lista com 27 itens (incluindo alho), orçamento inicial R$ 582,00 e divisão em cinco pessoas (R$ 116,40 estimados por pessoa).
+- Preços reais totais por item podem ser preenchidos, com cálculo do total informado e divisão por cinco. Itens sem preço real mantêm o preço estimado na projeção final.
+- Checklist de compras e botão para copiar resumo. Preços e marcações ficam salvos apenas no navegador usado; não há sincronização entre os amigos. Bebidas alcoólicas são compradas individualmente.
