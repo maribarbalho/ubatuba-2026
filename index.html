@@ -24,6 +24,19 @@
 @media(max-width:900px){.market-grid{grid-template-columns:1fr}.market-calculator{padding:23px}}
 @media(max-width:600px){.market-section .container{padding-left:16px;padding-right:16px}.market-card h3{padding:16px 17px;font-size:18px}.market-shopping-item{min-height:56px;padding:12px 17px;gap:12px}.market-calculator{padding:20px 16px;border-radius:19px}.market-calc-body{grid-template-columns:1fr;gap:12px}.market-calc-top h3{font-size:24px}.market-five{font-size:21px;padding:10px 13px}.market-total-field input{font-size:18px;padding:15px}.market-item-desc strong{font-size:13px}.market-item-desc small{font-size:11px}}
 @media(max-width:360px){.market-five{display:none}.market-list-head h3{font-size:21px}.market-calculator{padding:17px 13px}}
+.payment-pix.is-locked{background:#f9f5eb}
+.pix-blurred{filter:blur(7px);opacity:.7;user-select:none;pointer-events:none;transition:filter .5s ease,opacity .5s ease}
+.pix-blurred.is-unlocked{filter:blur(0);opacity:1;user-select:text;pointer-events:auto}
+.payment-copy:disabled{opacity:.48;cursor:not-allowed}
+.payment-unlock{margin-top:13px;padding:17px 18px;border:1px solid #ead7b7;border-radius:14px;background:#fff}
+.payment-unlock label{display:block;font-size:13px;font-weight:700;color:var(--ink);margin-bottom:10px}
+.payment-unlock-row{display:flex;gap:10px;flex-wrap:wrap}
+.payment-unlock-row input{flex:1 1 160px;min-width:0;border:1px solid #c9d9ce;border-radius:10px;background:#fff;color:var(--ink);font-size:15px;padding:11px 13px}
+.payment-unlock-row input:focus{outline:2px solid #5b9b90;outline-offset:1px}
+.payment-unlock-row button{min-width:145px}
+.payment-unlock .payment-unlock-status{font-size:12px;margin:9px 0 0;color:#76674e}
+.payment-unlock[hidden]{display:none}
+@media(max-width:600px){.payment-unlock{padding:14px}.payment-unlock-row{flex-direction:column}.payment-unlock-row input,.payment-unlock-row button{flex:0 0 auto;width:100%;min-width:0}.payment-unlock-row button{padding:12px}}
 </style></head><body>
 <header><div class="nav"><a class="logo" href="#top">Uba<span>tuba.</span> <svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></a><nav><a href="#roteiro">Roteiro</a><a href="#hospedagem">Hospedagem</a><a href="#gastos">Gastos</a><a href="#mercado">Mercado</a><a href="#checklist">Checklist</a></nav><button class="navpill" id="share">↗ Compartilhar</button></div></header>
 <main id="top"><section class="hero"><div class="heroin fade"><div class="eyebrow"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V9m0 0C8 6 5 7 3 10m9-1c0-5-2-7-6-7m6 7c3-5 7-6 10-3m-10 3c5-1 8 0 10 4M12 9c1-5-1-7-4-8"/></svg> 18 A 20 DE DEZEMBRO · 2026</div><h1>Sol, mar<br>e <em>Ubatuba.</em></h1><p>Três dias, cinco pessoas e muitas histórias pra contar. Um roteiro leve, cheio de praia, piscina e boas lembranças.</p><div class="heroactions"><a class="btn" href="#roteiro">Explorar o roteiro ↓</a><a class="btn secondary" href="#hospedagem">Conhecer a casa ↗</a></div><div class="countdown" aria-label="Contagem regressiva"><div class="timebox"><b id="d">--</b><small>dias</small></div><div class="timebox"><b id="h">--</b><small>horas</small></div><div class="timebox"><b id="m">--</b><small>min</small></div><div class="timebox"><b id="s">--</b><small>seg</small></div></div></div></section>
@@ -44,7 +57,18 @@
     <div class="payment-countdown" id="rental-payment-countdown" aria-live="polite">Calculando prazo...</div>
   </div>
   <p>A primeira transferência do aluguel deve ser feita para <strong>Vitorinha</strong> até <strong>10/12/2026</strong>.</p>
-  <div class="payment-pix"><span><small>Chave Pix (telefone)</small><strong id="rental-pix-key">11937188999</strong></span><button type="button" class="payment-copy" id="copy-rental-pix" aria-label="Copiar chave Pix para pagamento da Vitorinha">Copiar chave</button></div>
+  <div class="payment-pix is-locked" id="rental-pix-box">
+<span><small>Chave Pix (telefone)</small><strong id="rental-pix-key" class="pix-blurred" aria-label="Chave Pix oculta">11 9•••• ••••</strong></span>
+<button type="button" class="payment-copy" id="copy-rental-pix" disabled aria-label="Copiar chave Pix bloqueada">Copiar chave</button>
+</div>
+<form class="payment-unlock" id="rental-pix-unlock">
+<label for="rental-dog-answer">Qual é o nome do cachorro do Julio?</label>
+<div class="payment-unlock-row">
+<input type="text" id="rental-dog-answer" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Sua resposta" required>
+<button type="submit" class="payment-copy" id="rental-unlock-btn">Desbloquear Pix</button>
+</div>
+<p class="payment-unlock-status" id="rental-unlock-status" role="status" aria-live="polite">Responda para remover o blur da chave.</p>
+</form>
   <p class="payment-alert-foot">Prazo contado por dias de calendário, no horário de Brasília. Confirme o valor da primeira transferência com a Vitorinha.</p>
 </div></div></section>
 
@@ -70,7 +94,54 @@
 <footer class="foot"><h2>Que venham os dias de sol. <svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></h2><p>Ubatuba · 18 a 20 de dezembro de 2026 · Feito para o Group 777.</p><p style="margin-top:12px;opacity:.75">Roteiro sujeito a mudanças. Desfrutem sem pressa </p></footer>
 <script>
 (function(){const target=new Date('2026-12-18T00:00:00-03:00').getTime();function tick(){const diff=Math.max(0,target-Date.now()),ds=Math.floor(diff/864e5),hs=Math.floor(diff/36e5)%24,ms=Math.floor(diff/6e4)%60,ss=Math.floor(diff/1e3)%60;for(const [id,val] of [['d',ds],['h',hs],['m',ms],['s',ss]])document.getElementById(id).textContent=String(val).padStart(2,'0')}tick();setInterval(tick,1000);document.querySelectorAll('#checkitems input').forEach(x=>{try{x.checked=localStorage.getItem('ubatuba26_'+x.dataset.key)==='1'}catch{}x.addEventListener('change',()=>{try{localStorage.setItem('ubatuba26_'+x.dataset.key,x.checked?'1':'0')}catch{}})});document.getElementById('share').addEventListener('click',async()=>{const data={title:'Ubatuba 2026',text:'Nosso roteiro de 18 a 20/12 em Ubatuba!',url:location.href};if(navigator.share){try{await navigator.share(data)}catch{}}else{try{await navigator.clipboard.writeText(location.href);alert('Link copiado!')}catch{alert('Publique o HTML para compartilhar um link com a turma.')}}});})();
-(function(){const deadline=Date.UTC(2026,11,10);const badge=document.getElementById('rental-payment-countdown');const btn=document.getElementById('copy-rental-pix');function updatePaymentCountdown(){const parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());const val=t=>Number(parts.find(p=>p.type===t).value);const today=Date.UTC(val('year'),val('month')-1,val('day'));const days=Math.round((deadline-today)/86400000);badge.textContent=days>1?'Faltam '+days+' dias':days===1?'Falta 1 dia':days===0?'Vence hoje!':'Prazo encerrado';badge.classList.toggle('is-overdue',days<0);}updatePaymentCountdown();setInterval(updatePaymentCountdown,60000);btn.addEventListener('click',async()=>{const key=document.getElementById('rental-pix-key').textContent;try{await navigator.clipboard.writeText(key);btn.textContent='Chave copiada!';setTimeout(()=>btn.textContent='Copiar chave',2500)}catch{window.prompt('Copie a chave Pix:',key)}})})();
+(function(){
+const deadline=Date.UTC(2026,11,10);
+const badge=document.getElementById('rental-payment-countdown');
+const pixBox=document.getElementById('rental-pix-box');
+const pixText=document.getElementById('rental-pix-key');
+const copyBtn=document.getElementById('copy-rental-pix');
+const unlock=document.getElementById('rental-pix-unlock');
+const answer=document.getElementById('rental-dog-answer');
+const status=document.getElementById('rental-unlock-status');
+const submit=document.getElementById('rental-unlock-btn');
+let revealed='';
+function updateCountdown(){
+ const parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
+ const get=k=>Number(parts.find(p=>p.type===k).value);
+ const days=Math.round((deadline-Date.UTC(get('year'),get('month')-1,get('day')))/86400000);
+ badge.textContent=days>1?'Faltam '+days+' dias':days===1?'Falta 1 dia':days===0?'Vence hoje!':'Prazo encerrado';
+ badge.classList.toggle('is-overdue',days<0);
+}
+updateCountdown();setInterval(updateCountdown,60000);
+const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function reveal(text){
+ if(!crypto.subtle)throw Error('crypto unavailable');
+ const pass=new TextEncoder().encode(text.trim().normalize('NFKC').toLocaleLowerCase('pt-BR'));
+ const material=await crypto.subtle.importKey('raw',pass,'PBKDF2',false,['deriveKey']);
+ const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b64('WzzEUtDT1+9+XjIQXTfnsg=='),iterations:120000,hash:'SHA-256'},material,{name:'AES-GCM',length:256},false,['decrypt']);
+ const data=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64('3WCjA7BnKMF2Gm13')},key,b64('bqo75EpfxVYyt5KFq13eUKEhwQEegw50Owgj'));
+ return new TextDecoder().decode(data);
+}
+unlock.addEventListener('submit',async e=>{
+ e.preventDefault();submit.disabled=true;status.textContent='Conferindo resposta...';
+ try{
+  revealed=await reveal(answer.value);
+  pixText.textContent=revealed;
+  pixText.classList.add('is-unlocked');
+  pixBox.classList.remove('is-locked');
+  pixText.setAttribute('aria-label','Chave Pix desbloqueada');
+  copyBtn.disabled=false;
+  copyBtn.setAttribute('aria-label','Copiar chave Pix da Vitorinha');
+  unlock.hidden=true;
+ }catch(err){status.textContent=crypto.subtle?'Resposta incorreta. Tente novamente.':'Não foi possível desbloquear neste navegador.'}
+ finally{submit.disabled=false;}
+});
+copyBtn.addEventListener('click',async()=>{
+ if(!revealed)return;
+ try{await navigator.clipboard.writeText(revealed);copyBtn.textContent='Copiada!';setTimeout(()=>copyBtn.textContent='Copiar chave',2400)}
+ catch(e){window.prompt('Copie a chave Pix:',revealed)}
+});
+})();
 
 
 /* Checklist de mercado e divisão de valor único por 5 */
