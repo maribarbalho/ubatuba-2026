@@ -32,7 +32,7 @@ A galeria mostrará espaços reservados enquanto as imagens ainda não estiverem
 ## Primeiro pagamento do aluguel
 
 - A primeira transferência deve ser enviada para **Vitorinha** até **10/12/2026**.
-- Chave Pix (telefone): **11937188999**.
+- A chave Pix não é publicada nesta documentação. O formulário do site é uma barreira visual e não substitui autenticação.
 - O site mostra uma contagem regressiva por dia de calendário (horário de Brasília). O valor desta primeira transferência deve ser confirmado com Vitorinha. A chave aparece desfocada e é revelada apenas após responder à pergunta sobre o cachorro do Julio. O desbloqueio acontece no próprio navegador; como o site é público e a resposta é simples, não constitui proteção de segurança forte.
 
 ## Mercado: Group 777
