@@ -37,6 +37,8 @@ A galeria mostrará espaços reservados enquanto as imagens ainda não estiverem
 
 ## Mercado — Group 777
 
-- Lista com 27 itens (incluindo alho), orçamento inicial R$ 582,00 e divisão em cinco pessoas (R$ 116,40 estimados por pessoa).
-- Preços reais totais por item podem ser preenchidos, com cálculo do total informado e divisão por cinco. Itens sem preço real mantêm o preço estimado na projeção final.
-- Checklist de compras e botão para copiar resumo. Preços e marcações ficam salvos apenas no navegador usado; não há sincronização entre os amigos. Bebidas alcoólicas são compradas individualmente.
+- Lista com 25 itens e quantidades para 5 pessoas, organizada por churrascos, café da manhã, bebidas e apoio.
+- Ovos e guardanapos foram retirados; papel-toalha foi mantido uma única vez; sal grosso foi substituído por sal de parrilla.
+- Um único campo no final recebe o valor real total da compra e calcula automaticamente quanto cada uma das 5 pessoas deve pagar.
+- Layout responsivo em uma coluna nos celulares, com checkboxes para marcar compras. Total e marcações ficam salvos localmente no navegador; não há sincronização entre amigos.
+- Bebidas alcoólicas são individuais, fora da divisão.
