@@ -22,8 +22,8 @@ A galeria mostrará espaços reservados enquanto as imagens ainda não estiverem
 
 ## Informações da viagem
 
-- O aluguel de R$ 1.300 é dividido entre sete pessoas.
-- Gasolina estimada em R$ 300 e pedágios estimados em R$ 100, divididos somente entre os cinco passageiros do **Carro 1**.
+- O aluguel de R$ 1.300 é dividido igualmente entre cinco pessoas (R$ 260 por pessoa).
+- Gasolina estimada em R$ 300 e pedágios estimados em R$ 100, divididos igualmente entre os cinco participantes do **Carro 1** (R$ 80 por pessoa).
 - A trilha de sábado é opcional, com transporte de barco a consultar previamente.
 - A programação e os valores podem mudar; horários de check-in/check-out devem ser confirmados com a anfitriã.
 
