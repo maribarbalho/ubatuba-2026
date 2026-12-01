@@ -25,7 +25,7 @@ A galeria mostrará espaços reservados enquanto as imagens ainda não estiverem
 - O aluguel de R$ 1.300 é dividido igualmente entre cinco pessoas (R$ 260 por pessoa), com total previsto de R$ 340,00 por pessoa incluindo o transporte estimado.
 - Gasolina estimada em R$ 300 e reserva estimada de pedágios de R$ 100 para ida e volta: R$ 60,00 de gasolina + R$ 20,00 de pedágios por pessoa; transporte estimado de R$ 80,00 por pessoa. O valor real pode variar conforme a rota.
 - A trilha de sábado é opcional, com transporte de barco a consultar previamente.
-- A programação e os valores podem mudar; horários de check-in/check-out devem ser confirmados com a anfitriã.
+- Conforme a reserva do Airbnb: check-in sexta-feira 18/12/2026 às 15h e check-out domingo 20/12/2026 às 11h. O aquário fica planejado para depois da saída da casa. A programação e os valores podem mudar.
 
 **Observação:** os itens do checklist são salvos localmente no navegador, não sincronizados entre os participantes.
 
