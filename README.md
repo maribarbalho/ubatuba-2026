@@ -23,6 +23,7 @@ A galeria mostrará espaços reservados enquanto as imagens ainda não estiverem
 ## Informações da viagem
 
 - O aluguel de R$ 1.300 é dividido igualmente entre cinco pessoas (R$ 260 por pessoa), com total previsto de R$ 340,00 por pessoa incluindo o transporte estimado.
+- Em 17/12/2026, abastecimento real de **R$ 211,53**, comprovado por recibo do posto em Jandira, com divisão igual entre cinco pessoas: três cotas de R$ 42,31 e duas de R$ 42,30. O gasto é parcial, não uma previsão de combustível final. Restam R$ 88,47 até a previsão inicial de R$ 300, mas pode haver outros abastecimentos.
 - Gasolina estimada em R$ 300 e reserva estimada de pedágios de R$ 100 para ida e volta: R$ 60,00 de gasolina + R$ 20,00 de pedágios por pessoa; transporte estimado de R$ 80,00 por pessoa. O valor real pode variar conforme a rota.
 - A trilha de sábado é opcional, com transporte de barco a consultar previamente.
 - Conforme a reserva do Airbnb: check-in sexta-feira 18/12/2026 às 15h e check-out domingo 20/12/2026 às 11h. O aquário fica planejado para depois da saída da casa. A programação e os valores podem mudar.
